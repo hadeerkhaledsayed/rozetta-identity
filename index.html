@@ -82,7 +82,7 @@ section{padding-top:56px}
 .tname{font-family:var(--display);direction:ltr;text-align:left;font-size:25px;line-height:1;position:relative}
 .tmeta{font-size:13px;font-weight:600;position:relative}
 .tmeta b{font-family:var(--en);direction:ltr;unicode-bidi:isolate}
-.avail{position:relative;display:flex;gap:4px;margin-top:6px;direction:ltr}.avail i{font-style:normal;font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.85);color:#0F1E3D;border-radius:6px;padding:1px 6px}
+.avail{position:relative;display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;direction:ltr}.avail i{font-style:normal;font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.85);color:#0F1E3D;border-radius:6px;padding:1px 6px}
 .multi{margin-top:18px;background:#fff;border:2px solid var(--blue);border-radius:20px;padding:18px}.multi h3{color:var(--blue);margin-bottom:4px}.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}.mgrid>div{background:var(--frost);border-radius:14px;padding:12px}.mgrid b{display:block;margin-top:8px}.mgrid p{font-size:14px;color:var(--muted)}.sw2{display:block;height:34px;border-radius:10px}
 .cube{position:absolute;right:-14px;bottom:-14px;width:64px;height:64px;border-radius:14px;transform:rotate(18deg);background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(255,255,255,.15));border:2px solid rgba(255,255,255,.55)}
 
@@ -219,8 +219,8 @@ a{color:var(--blue)}
   <div class="sec-top"><span class="n">03</span><h2>ألوان الفليڤرز</h2></div>
   <p class="intro">لون الخلفية بتاع كل فليڤر، ولون الكلام اللي يتكتب عليه. الخلفية بتاخد لون الفاكهة بدرجة هادية، والإزازة الشفافة بالليبل الأبيض بتنط عليها لوحدها. فيه 30 فليڤر في 3 أنواع: <b>MTL</b> و<b>SALT</b> و<b>DL</b>، والشارات اللي تحت كل كارت بتقول الفليڤر موجود في أنهي نوع. ولما فليڤر جديد ينزل بيتختارله لون بنفس القاعدة.</p>
 <div class="line"><div class="line-head"><h3>فواكه المانجو</h3><p>المانجو ومشتقاتها: ألوان دافية صفرا وبرتقالي</p></div><div class="tiles">
-<div class="tile" style="--bg:#F4C24F;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO</span><span class="tmeta">أصفر زبدة · <b>#F4C24F</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#E9D46A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO PINEAPPLE</span><span class="tmeta">ليموني هادي · <b>#E9D46A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F4C24F;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO</span><span class="tmeta">أصفر زبدة · <b>#F4C24F</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i><i style="background:#0F1E3D;color:#fff">EXTRA COOL</i></span></div>
+<div class="tile" style="--bg:#E9D46A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO PINEAPPLE</span><span class="tmeta">ليموني هادي · <b>#E9D46A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#F7B27A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO PEACH</span><span class="tmeta">مشمشي · <b>#F7B27A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 <div class="tile" style="--bg:#F39A6B;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW MANGO</span><span class="tmeta">برتقالي فراولة · <b>#F39A6B</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 <div class="tile" style="--bg:#9CC56B;--ink:#0F1E3D"><span class="cube"></span><span class="tname">KIWI MANGO</span><span class="tmeta">أخضر كيوي · <b>#9CC56B</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
@@ -228,23 +228,23 @@ a{color:var(--blue)}
 <div class="tile" style="--bg:#F07C8E;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DRAGON MANGO</span><span class="tmeta">مرجاني وردي · <b>#F07C8E</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 </div></div>
 <div class="line"><div class="line-head"><h3>الفراولة</h3><p>درجات الأحمر والبينك</p></div><div class="tiles">
-<div class="tile" style="--bg:#E46A6A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">STRAW MELON</span><span class="tmeta">فراولي · <b>#E46A6A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#E46A6A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">STRAW MELON</span><span class="tmeta">فراولي · <b>#E46A6A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#E88AA0;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW KIWI</span><span class="tmeta">بينك فراولة · <b>#E88AA0</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#F3B6C6;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW CREAM</span><span class="tmeta">بينك كريمي · <b>#F3B6C6</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F3B6C6;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW CREAM</span><span class="tmeta">بينك كريمي · <b>#F3B6C6</b></span><span class="avail"><i>MTL</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#EF8F7C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW PINEAPPLE</span><span class="tmeta">سلمون · <b>#EF8F7C</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 </div></div>
 <div class="line"><div class="line-head"><h3>استوائي: دراجون وباشون وجوافة</h3><p>فوشيا وموڤ وبرقوقي</p></div><div class="tiles">
-<div class="tile" style="--bg:#D9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">DRAGON FRUIT</span><span class="tmeta">فوشيا هادي · <b>#D9578E</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#D9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">DRAGON FRUIT</span><span class="tmeta">فوشيا هادي · <b>#D9578E</b></span><span class="avail"><i>MTL</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#F49AB3;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DRAGON GUAVA</span><span class="tmeta">روز جوافة · <b>#F49AB3</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#B9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">PASSION FRUIT</span><span class="tmeta">برقوقي وردي · <b>#B9578E</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#B9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">PASSION FRUIT</span><span class="tmeta">برقوقي وردي · <b>#B9578E</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#C584B8;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PASSION MELON</span><span class="tmeta">موڤ · <b>#C584B8</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#7FB08A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PASSION KIWI GUAVA</span><span class="tmeta">أخضر سيج · <b>#7FB08A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#7FB08A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">KIWI PASSION FRUIT</span><span class="tmeta">أخضر سيج · <b>#7FB08A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 </div></div>
 <div class="line"><div class="line-head"><h3>خوخ وبطيخ وتفاح</h3><p>ألوان منعشة: خوخي وأخضر وفيروزي</p></div><div class="tiles">
 <div class="tile" style="--bg:#F7B2A0;--ink:#0F1E3D"><span class="cube"></span><span class="tname">SUGAR PEACH · خوخة سكري</span><span class="tmeta">خوخي سكري · <b>#F7B2A0</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 <div class="tile" style="--bg:#F28C8C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PEACH MANGO WATERMELON</span><span class="tmeta">بطيخي خوخي · <b>#F28C8C</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#5FB38A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">WATERMELON</span><span class="tmeta">أخضر بطيخ · <b>#5FB38A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#B7D97C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">APPLE MELON</span><span class="tmeta">أخضر فاتح · <b>#B7D97C</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#5FB38A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">WATERMELON</span><span class="tmeta">أخضر بطيخ · <b>#5FB38A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
+<div class="tile" style="--bg:#B7D97C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">APPLE MELON</span><span class="tmeta">أخضر فاتح · <b>#B7D97C</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#8FCB7A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">GREEN APPLE</span><span class="tmeta">أخضر تفاح · <b>#8FCB7A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 <div class="tile" style="--bg:#7FC8B8;--ink:#0F1E3D"><span class="cube"></span><span class="tname">FAYROUZ</span><span class="tmeta">فيروزي · <b>#7FC8B8</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 </div></div>
@@ -256,11 +256,11 @@ a{color:var(--blue)}
 </div></div>
 <div class="line"><div class="line-head"><h3>مشروبات ولبان</h3><p>الليبل غامق أو الفليڤر مش فاكهة: خلفيات غامقة أو بينك لبان</p></div><div class="tiles">
 <div class="tile" style="--bg:#5A2E22;--ink:#F4F9FF"><span class="cube"></span><span class="tname">COLA</span><span class="tmeta">بني كولا · <b>#5A2E22</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
-<div class="tile" style="--bg:#2F4A9E;--ink:#F4F9FF"><span class="cube"></span><span class="tname">REDBULL</span><span class="tmeta">أزرق فضي · <b>#2F4A9E</b></span><span class="avail"><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#2F4A9E;--ink:#F4F9FF"><span class="cube"></span><span class="tname">REDBULL</span><span class="tmeta">أزرق فضي · <b>#2F4A9E</b></span><span class="avail"><i>SALT</i><i>DL</i><i style="background:#1F5FD6;color:#fff">SUPER COOL</i></span></div>
 <div class="tile" style="--bg:#F7A8CF;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DOUBLE BUBBLE MINT</span><span class="tmeta">بينك لبان · <b>#F7A8CF</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
 <div class="tile" style="--bg:#5E3A6E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">BLACKCURRANT BUBBLEGUM</span><span class="tmeta">برقوقي غامق · <b>#5E3A6E</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
 </div></div>
-<p class="note"><b>ملحوظة:</b> الـ Ice والـ Super Cool مش بيغيروا اللون. Mango Ice وMango Super Cool الاتنين أصفر زبدة، والفرق بيبان في كمية التلج في البوست. وكمان MTL وSALT وDL نفس اللون، والفرق في الإزازة والكلام.</p>
+<p class="note"><b>ملحوظة:</b> الأسامي والخطوط هنا من منيو روزيتا. خط SALT كله Super Cool، والشارة الزرقا SUPER COOL معناها إن الفليڤر نازل كمان Super Cool في DL أو MTL. الـ Ice والـ Super Cool مش بيغيروا اللون. Mango Ice وMango Super Cool الاتنين أصفر زبدة، والفرق بيبان في كمية التلج في البوست. وكمان MTL وSALT وDL نفس اللون، والفرق في الإزازة والكلام.</p>
 <div class="multi">
   <h3>بوست فيه كذا إزازة أو كذا لون</h3>
   <p>عادي نحط كذا إزازة مع بعض، وعادي ندخّل كذا لون في نفس البوست. القواعد:</p>
