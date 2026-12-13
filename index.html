@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هوية Rozetta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Poppins:wght@500;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: icy light brand book — frosted hero with the script wordmark, core colors, a wall of fruit tiles, rules and post mockups */
+  --frost:#F4F9FF;
+  --panel:#FFFFFF;
+  --line:#DCE7F5;
+  --blue:#1F5FD6;
+  --sky:#6EC1F0;
+  --navy:#0F1E3D;
+  --silver:#C0C6D2;
+  --muted:#5D6B86;
+  --script:"Pacifico",cursive;
+  --display:"Lilita One","Arial Rounded MT Bold",sans-serif;
+  --ar-display:"Lalezar","IBM Plex Sans Arabic",sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --en:"Poppins","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--frost);color:var(--navy);font-family:var(--body);font-size:16px;line-height:1.75}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:400}
+h2{font-family:var(--ar-display);font-size:clamp(30px,4vw,42px);color:var(--navy);line-height:1.25}
+h3{font-family:var(--ar-display);font-size:22px;line-height:1.35}
+p{margin:0}
+.en,.hex{font-family:var(--en);direction:ltr;unicode-bidi:isolate}
+
+/* hero */
+.hero{position:relative;overflow:hidden;margin:0 -20px;padding:52px 20px 40px;background:
+  radial-gradient(circle at 12% 20%,rgba(255,255,255,.9) 0 8%,transparent 9%),
+  radial-gradient(circle at 85% 70%,rgba(255,255,255,.6) 0 6%,transparent 7%),
+  linear-gradient(135deg,#BFE6FB 0%,#8FD0F4 35%,#F7C6D9 70%,#FDE3A7 100%);border-radius:0 0 36px 36px}
+.hero-in{max-width:1080px;margin:0 auto}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:700;color:#fff;background:var(--blue);border-radius:99px;padding:4px 16px;font-size:14px}
+.word{font-family:var(--script);direction:ltr;text-align:left;font-size:clamp(76px,15vw,190px);line-height:1.15;color:var(--blue);margin:10px 0 0;text-shadow:0 6px 0 #fff,0 14px 30px rgba(31,95,214,.25)}
+.word small{display:block;font-family:var(--en);font-weight:700;font-size:clamp(13px,1.6vw,18px);letter-spacing:.35em;color:var(--navy);text-shadow:none;margin:-6px 0 0 8px}
+.hero-row{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:end;margin-top:18px}
+.lead{font-size:19px;max-width:54ch}
+.slogan{font-family:var(--display);direction:ltr;text-align:left;font-size:clamp(28px,3.6vw,42px);line-height:1.05;color:var(--navy)}
+.slogan small{display:block;font-family:var(--body);direction:rtl;text-align:right;font-size:14px;color:var(--muted);margin-top:8px}
+.strip{display:flex;height:14px;border-radius:99px;overflow:hidden;margin-top:28px;box-shadow:0 0 0 3px #fff}
+.strip i{flex:1}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(244,249,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -20px;padding:10px 20px;display:flex;gap:8px;overflow-x:auto}
+nav a{flex:none;color:var(--navy);text-decoration:none;font-size:14px;font-weight:600;border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 14px}
+nav a:hover,nav a:focus-visible{border-color:var(--blue);color:var(--blue);outline:none}
+
+section{padding-top:56px}
+.sec-top{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-top .n{font-family:var(--display);font-size:46px;color:var(--blue);line-height:1;direction:ltr}
+.intro{color:var(--muted);max-width:70ch;margin-bottom:22px}
+
+.concept{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 10px 26px -20px rgba(15,30,61,.35)}
+.card h3{color:var(--blue);margin-bottom:6px}
+
+.cores{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.core{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.core-chip{background:var(--bg);color:var(--ink);height:120px;display:flex;align-items:flex-end;padding:10px 14px;border-bottom:1px solid var(--line)}
+.core-chip .hex{font-weight:700;font-size:15px}
+.core h3{padding:12px 14px 0;font-size:21px}
+.core .en{padding:0 14px;color:var(--muted);font-size:13px}
+.core p:last-child{padding:6px 14px 14px;font-size:14px}
+.ratio{display:flex;height:46px;border-radius:14px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+.ratio div{display:grid;place-items:center;font-size:13px;font-weight:700}
+
+.line{margin-top:26px}
+.line-head{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:12px}
+.line-head p{color:var(--muted);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.tile{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);border-radius:18px;min-height:140px;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.tname{font-family:var(--display);direction:ltr;text-align:left;font-size:25px;line-height:1;position:relative}
+.tmeta{font-size:13px;font-weight:600;position:relative}
+.tmeta b{font-family:var(--en);direction:ltr;unicode-bidi:isolate}
+.avail{position:relative;display:flex;gap:4px;margin-top:6px;direction:ltr}.avail i{font-style:normal;font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.85);color:#0F1E3D;border-radius:6px;padding:1px 6px}
+.multi{margin-top:18px;background:#fff;border:2px solid var(--blue);border-radius:20px;padding:18px}.multi h3{color:var(--blue);margin-bottom:4px}.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}.mgrid>div{background:var(--frost);border-radius:14px;padding:12px}.mgrid b{display:block;margin-top:8px}.mgrid p{font-size:14px;color:var(--muted)}.sw2{display:block;height:34px;border-radius:10px}
+.cube{position:absolute;right:-14px;bottom:-14px;width:64px;height:64px;border-radius:14px;transform:rotate(18deg);background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(255,255,255,.15));border:2px solid rgba(255,255,255,.55)}
+
+.type{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.spec{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px}
+.spec .tag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--blue);border-radius:6px;padding:1px 8px;margin-bottom:10px}
+.spec .s0{font-family:var(--script);direction:ltr;text-align:left;font-size:52px;line-height:1.3;color:var(--blue)}
+.spec .s1{font-family:var(--display);direction:ltr;text-align:left;font-size:54px;line-height:1;color:var(--navy)}
+.spec .s2{font-family:var(--ar-display);font-size:42px;line-height:1.3;color:#D9578E}
+.spec .s3{font-family:var(--en);direction:ltr;text-align:left;font-size:19px;font-weight:700;letter-spacing:.16em;color:var(--blue)}
+.spec .s4{font-size:20px}
+.spec p.how{color:var(--muted);font-size:14px;margin-top:8px}
+
+.logo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.lg{border-radius:20px;padding:18px;min-height:170px;display:flex;flex-direction:column;gap:10px;justify-content:space-between;border:1px solid var(--line)}
+.heart{width:92px;height:70px;display:grid;place-items:center;font-family:var(--script);color:var(--blue);font-size:22px;background:#fff;border-radius:46% 46% 50% 50%/55% 55% 45% 45%;box-shadow:0 0 0 3px var(--silver)}
+.ok{color:#1FA35B;font-weight:700}
+.no{color:#E5383B;font-weight:700}
+
+.mocks{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.mock{flex:0 1 calc((100% - 48px)/3);min-width:240px;max-width:340px}
+.post{position:relative;container-type:inline-size;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--bg);color:var(--ink);direction:ltr;box-shadow:0 24px 44px -26px rgba(15,30,61,.55)}
+.lgo{position:absolute;top:5cqw;right:5cqw;width:15cqw;height:11cqw;border-radius:46% 46% 50% 50%/55% 55% 45% 45%;background:#fff;color:var(--blue);display:grid;place-items:center;font-family:var(--script);font-size:3.6cqw;z-index:5;box-shadow:0 0 0 .6cqw var(--silver)}
+.headline{position:absolute;top:8cqw;left:6cqw;right:6cqw;font-family:var(--display);font-size:13cqw;line-height:.95;color:var(--word);z-index:3}
+.scr{font-family:var(--script);font-size:12cqw;line-height:1.2}
+.behind{position:absolute;left:0;right:0;top:30cqw;font-family:var(--display);font-size:19cqw;line-height:.9;text-align:center;color:var(--word);z-index:1;opacity:.95}
+.bottle{position:absolute;width:18cqw;height:52cqw;bottom:12cqw;z-index:2}
+.bottle.c{left:50%;transform:translateX(-50%)}
+.bottle .cap{position:absolute;top:0;left:24%;width:52%;height:24%;background:linear-gradient(90deg,#E9EEF5,#FFFFFF 45%,#D6DEEA);border-radius:12% 12% 6% 6%}
+.bottle .cap::before{content:"";position:absolute;top:-34%;left:34%;width:32%;height:38%;background:#F4F7FB;border-radius:30% 30% 0 0}
+.bottle .body{position:absolute;top:22%;left:0;right:0;bottom:0;border-radius:16%/8%;background:linear-gradient(180deg,rgba(255,255,255,.95) 0 40%,var(--label) 40% 100%);box-shadow:inset -1.6cqw 0 0 rgba(0,0,0,.08),inset 1.2cqw 0 0 rgba(255,255,255,.5)}
+.bottle .body::before{content:"";position:absolute;top:5%;left:0;right:0;height:8%;background:var(--blue)}
+.bottle .body::after{content:"Rozetta";position:absolute;top:17%;left:0;right:0;text-align:center;font-family:var(--script);font-size:3.3cqw;color:var(--blue)}
+.ice{position:absolute;width:var(--s);height:var(--s);border-radius:20%;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.25));border:.5cqw solid rgba(255,255,255,.75);transform:rotate(var(--r));z-index:4}
+.fruit{position:absolute;border-radius:50%;background:var(--d);z-index:1}
+.wave{position:absolute;left:-10%;right:-10%;bottom:-6cqw;height:30cqw;border-radius:50%;background:rgba(255,255,255,.35);z-index:1}
+.split{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.or{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);width:14cqw;height:14cqw;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-family:var(--display);font-size:5.5cqw;z-index:4;box-shadow:0 0 0 .8cqw var(--blue)}
+.cap-label{margin-top:12px;text-align:center;font-weight:700;color:var(--navy)}
+.cap-label small{display:block;font-weight:400;color:var(--muted);font-size:14px;line-height:1.6;margin-top:2px}
+
+.fixed{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 22px}
+.fixed span{background:#fff;border:2px solid var(--blue);color:var(--navy);border-radius:99px;padding:4px 14px;font-size:14px;font-weight:600}
+.note{margin-top:16px;padding:12px 16px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.note b{color:var(--blue)}
+
+table{border-collapse:collapse;width:100%;min-width:560px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--blue);font-size:14px;background:#EEF5FF}
+tr:last-child td{border-bottom:0}
+.mix{display:flex;height:58px;border-radius:16px;overflow:hidden;margin-bottom:12px}
+.mix div{display:grid;place-items:center;font-weight:700;font-size:13px;text-align:center;line-height:1.2;padding:0 4px}
+
+.voice{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.say{border-radius:20px;padding:18px;background:var(--panel);border:1px solid var(--line)}
+.say h3{margin-bottom:8px}
+.say ul{margin:0;padding-inline-start:20px}
+.say li{margin-bottom:4px}
+.tl{display:flex;flex-wrap:wrap;gap:8px}
+.tl span{font-family:var(--display);direction:ltr;font-size:22px;line-height:1.2;background:var(--blue);color:#fff;border-radius:12px;padding:6px 14px}
+.tl span.alt{background:#fff;color:var(--blue);border:2px solid var(--blue)}
+.tl span.ar{font-family:var(--ar-display);direction:rtl;font-size:24px;background:#D9578E;color:#fff}
+
+.dd{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.dd .say{border-top:6px solid var(--k)}
+.dd .say h3{color:var(--k)}
+
+.check{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.check li{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.check li::before{content:"";flex:none;width:20px;height:20px;border:2px solid var(--blue);border-radius:6px;margin-top:4px}
+
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+a{color:var(--blue)}
+@media (max-width:720px){.hero-row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){
+  .tile{transition:transform .18s ease}
+  .tile:hover{transform:translateY(-4px) rotate(-.6deg)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="hero-in">
+    <span class="kicker">هوية Rozetta · نظام البوستات والريلز</span>
+    <h1 class="word" aria-label="Rozetta Premium E. Juice">Rozetta<small>PREMIUM E. JUICE</small></h1>
+    <div class="hero-row">
+      <p class="lead">روزيتا براند فواكه ساقعة. الهوية مبنية على أزرق اللوجو والتلج ثابتين في كل ديزاين، ولون لكل فليڤر من لون الفاكهة نفسها، فالبوست يتعرف قبل ما حد يقرا الاسم.</p>
+      <p class="slogan">ENJOY WITH<br>EACH PUFF.<small>الجملة اللي على الكوفر، والشعار الرئيسي</small></p>
+    </div>
+    <div class="strip" aria-hidden="true">
+      <i style="background:#1F5FD6"></i><i style="background:#6EC1F0"></i><i style="background:#FFFFFF"></i><i style="background:#D9578E"></i><i style="background:#F08A6B"></i><i style="background:#F4C24F"></i><i style="background:#9CC56B"></i><i style="background:#7FC8B8"></i><i style="background:#E46A6A"></i><i style="background:#F3B6C6"></i><i style="background:#8A5DB0"></i><i style="background:#5B6FB8"></i><i style="background:#2F4A9E"></i><i style="background:#5A2E22"></i>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="أقسام الهوية">
+  <a href="#idea">الفكرة</a><a href="#core">الألوان الأساسية</a><a href="#flavors">ألوان الفليڤرز</a><a href="#type">الخطوط</a><a href="#logo">اللوجو</a><a href="#post">شكل البوست</a><a href="#formats">المقاسات والمحتوى</a><a href="#voice">الكلام</a><a href="#rules">اعمل ومتعملش</a><a href="#checklist">قبل النشر</a>
+</nav>
+
+<section id="idea">
+  <div class="sec-top"><span class="n">01</span><h2>الفكرة: أزرق وتلج، ولون لكل فاكهة</h2></div>
+  <p class="intro">الهوية مبنية على حاجتين. الأولى ثابتة وبتقول "ده روزيتا"، والتانية بتتغير وبتقول "ده أنهي فليڤر". الشكل ده متاخد من أحسن البوستات اللي نزلت على الصفحة: الإزازة في النص، والفاكهة والتلج حواليها، والخلفية بلون الفاكهة.</p>
+  <div class="concept">
+    <div class="card"><h3>الثابت</h3><p>أزرق روزيتا في اللوجو والعناوين، وأزرق التلج والأبيض الثلجي في التلج والإضاءة. الأزرق والتلج موجودين في كل ديزاين من غير استثناء.</p></div>
+    <div class="card"><h3>المتغير</h3><p>كل فليڤر ليه لون واحد ثابت طول السنة، متاخد من لون الفاكهة: الدراجون فروت دايماً فوشيا هادي، والمانجو دايماً أصفر زبدة. المتابع يحفظ اللون مع الوقت. وعادي نجمع كذا فليڤر وكذا لون في بوست واحد.</p></div>
+    <div class="card"><h3>التلج في كل بوست</h3><p>خط روزيتا كله فليڤرات ساقعة (Ice وSuper Cool)، فالتلج هو اللي بيفرّق روزيتا عن أي براند تاني. مكعبات تلج، أو رشة مية، أو فروست على الإزازة.</p></div>
+    <div class="card"><h3>ألوان جيلنا</h3><p>ألوان فواكه هادية وغنية، زي مشمشي مع لبني وفوشيا مع أبيض ثلجي. مش فاقعة ومش باهتة، وبتشد اللي بيسكرول يقف عند البوست.</p></div>
+  </div>
+</section>
+
+<section id="core">
+  <div class="sec-top"><span class="n">02</span><h2>الألوان الأساسية</h2></div>
+  <p class="intro">متاخدة من لوجو روزيتا والإزازة. أي ديزاين لازم يكون فيه على الأقل أزرق روزيتا والأبيض الثلجي.</p>
+  <div class="cores">
+<div class="core" style="--bg:#1F5FD6;--ink:#FFFFFF"><div class="core-chip"><span class="hex">#1F5FD6</span></div><h3>أزرق روزيتا</h3><p>اللوجو، وأسماء الفليڤرز، وأي حاجة عايزة تلفت النظر</p></div>
+<div class="core" style="--bg:#6EC1F0;--ink:#0F1E3D"><div class="core-chip"><span class="hex">#6EC1F0</span></div><h3>أزرق التلج</h3><p>التلج والرشة والإضاءة حوالين الإزازة</p></div>
+<div class="core" style="--bg:#F4F9FF;--ink:#0F1E3D"><div class="core-chip"><span class="hex">#F4F9FF</span></div><h3>أبيض ثلجي</h3><p>الفروست، ودايرة اللوجو، والخلفيات الفاتحة</p></div>
+<div class="core" style="--bg:#C0C6D2;--ink:#0F1E3D"><div class="core-chip"><span class="hex">#C0C6D2</span></div><h3>فضي اللوجو</h3><p>إطار القلب حوالين اللوجو بس</p></div>
+<div class="core" style="--bg:#0F1E3D;--ink:#F4F9FF"><div class="core-chip"><span class="hex">#0F1E3D</span></div><h3>كحلي الليل</h3><p>الكلام على الخلفيات الفاتحة، وخلفيات Soda Edition</p></div>
+  </div>
+  <p style="margin-top:18px;font-weight:600">نسبة الألوان في البوست الواحد</p>
+  <div class="ratio" role="img" aria-label="60 في المية لون الفليڤر، 20 أبيض وتلج، 15 أزرق روزيتا، 5 كحلي">
+    <div style="flex:60;background:linear-gradient(90deg,#D9578E,#F08A6B,#F4C24F,#9CC56B);color:#0F1E3D">لون الفليڤر 60%</div>
+    <div style="flex:20;background:#F4F9FF;color:#0F1E3D">أبيض وتلج 20%</div>
+    <div style="flex:15;background:#1F5FD6;color:#fff">أزرق 15%</div>
+    <div style="flex:5;background:#0F1E3D;color:#fff">5%</div>
+  </div>
+</section>
+
+<section id="flavors">
+  <div class="sec-top"><span class="n">03</span><h2>ألوان الفليڤرز</h2></div>
+  <p class="intro">لون الخلفية بتاع كل فليڤر، ولون الكلام اللي يتكتب عليه. الخلفية بتاخد لون الفاكهة بدرجة هادية، والإزازة الشفافة بالليبل الأبيض بتنط عليها لوحدها. فيه 30 فليڤر في 3 أنواع: <b>MTL</b> و<b>SALT</b> و<b>DL</b>، والشارات اللي تحت كل كارت بتقول الفليڤر موجود في أنهي نوع. ولما فليڤر جديد ينزل بيتختارله لون بنفس القاعدة.</p>
+<div class="line"><div class="line-head"><h3>فواكه المانجو</h3><p>المانجو ومشتقاتها: ألوان دافية صفرا وبرتقالي</p></div><div class="tiles">
+<div class="tile" style="--bg:#F4C24F;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO</span><span class="tmeta">أصفر زبدة · <b>#F4C24F</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#E9D46A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO PINEAPPLE</span><span class="tmeta">ليموني هادي · <b>#E9D46A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F7B27A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">MANGO PEACH</span><span class="tmeta">مشمشي · <b>#F7B27A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F39A6B;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW MANGO</span><span class="tmeta">برتقالي فراولة · <b>#F39A6B</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#9CC56B;--ink:#0F1E3D"><span class="cube"></span><span class="tname">KIWI MANGO</span><span class="tmeta">أخضر كيوي · <b>#9CC56B</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#A77BC9;--ink:#FFFFFF"><span class="cube"></span><span class="tname">GRAPES MANGO</span><span class="tmeta">بنفسجي فاتح · <b>#A77BC9</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F07C8E;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DRAGON MANGO</span><span class="tmeta">مرجاني وردي · <b>#F07C8E</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+</div></div>
+<div class="line"><div class="line-head"><h3>الفراولة</h3><p>درجات الأحمر والبينك</p></div><div class="tiles">
+<div class="tile" style="--bg:#E46A6A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">STRAW MELON</span><span class="tmeta">فراولي · <b>#E46A6A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#E88AA0;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW KIWI</span><span class="tmeta">بينك فراولة · <b>#E88AA0</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F3B6C6;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW CREAM</span><span class="tmeta">بينك كريمي · <b>#F3B6C6</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#EF8F7C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">STRAW PINEAPPLE</span><span class="tmeta">سلمون · <b>#EF8F7C</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+</div></div>
+<div class="line"><div class="line-head"><h3>استوائي: دراجون وباشون وجوافة</h3><p>فوشيا وموڤ وبرقوقي</p></div><div class="tiles">
+<div class="tile" style="--bg:#D9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">DRAGON FRUIT</span><span class="tmeta">فوشيا هادي · <b>#D9578E</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F49AB3;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DRAGON GUAVA</span><span class="tmeta">روز جوافة · <b>#F49AB3</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#B9578E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">PASSION FRUIT</span><span class="tmeta">برقوقي وردي · <b>#B9578E</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#C584B8;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PASSION MELON</span><span class="tmeta">موڤ · <b>#C584B8</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#7FB08A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PASSION KIWI GUAVA</span><span class="tmeta">أخضر سيج · <b>#7FB08A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+</div></div>
+<div class="line"><div class="line-head"><h3>خوخ وبطيخ وتفاح</h3><p>ألوان منعشة: خوخي وأخضر وفيروزي</p></div><div class="tiles">
+<div class="tile" style="--bg:#F7B2A0;--ink:#0F1E3D"><span class="cube"></span><span class="tname">SUGAR PEACH · خوخة سكري</span><span class="tmeta">خوخي سكري · <b>#F7B2A0</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F28C8C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">PEACH MANGO WATERMELON</span><span class="tmeta">بطيخي خوخي · <b>#F28C8C</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#5FB38A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">WATERMELON</span><span class="tmeta">أخضر بطيخ · <b>#5FB38A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#B7D97C;--ink:#0F1E3D"><span class="cube"></span><span class="tname">APPLE MELON</span><span class="tmeta">أخضر فاتح · <b>#B7D97C</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#8FCB7A;--ink:#0F1E3D"><span class="cube"></span><span class="tname">GREEN APPLE</span><span class="tmeta">أخضر تفاح · <b>#8FCB7A</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#7FC8B8;--ink:#0F1E3D"><span class="cube"></span><span class="tname">FAYROUZ</span><span class="tmeta">فيروزي · <b>#7FC8B8</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+</div></div>
+<div class="line"><div class="line-head"><h3>توت وعنب</h3><p>درجات البنفسجي والأزرق</p></div><div class="tiles">
+<div class="tile" style="--bg:#8A5DB0;--ink:#FFFFFF"><span class="cube"></span><span class="tname">MIX BERRY</span><span class="tmeta">توتي · <b>#8A5DB0</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#6C7FD8;--ink:#FFFFFF"><span class="cube"></span><span class="tname">LIME BERRY</span><span class="tmeta">لافندر أزرق · <b>#6C7FD8</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#5B6FB8;--ink:#FFFFFF"><span class="cube"></span><span class="tname">BLUE GRAPES</span><span class="tmeta">عنبي أزرق · <b>#5B6FB8</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#B4465A;--ink:#FFFFFF"><span class="cube"></span><span class="tname">KIWI CHERRY BERRY</span><span class="tmeta">كريزي · <b>#B4465A</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+</div></div>
+<div class="line"><div class="line-head"><h3>مشروبات ولبان</h3><p>الليبل غامق أو الفليڤر مش فاكهة: خلفيات غامقة أو بينك لبان</p></div><div class="tiles">
+<div class="tile" style="--bg:#5A2E22;--ink:#F4F9FF"><span class="cube"></span><span class="tname">COLA</span><span class="tmeta">بني كولا · <b>#5A2E22</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#2F4A9E;--ink:#F4F9FF"><span class="cube"></span><span class="tname">REDBULL</span><span class="tmeta">أزرق فضي · <b>#2F4A9E</b></span><span class="avail"><i>SALT</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#F7A8CF;--ink:#0F1E3D"><span class="cube"></span><span class="tname">DOUBLE BUBBLE MINT</span><span class="tmeta">بينك لبان · <b>#F7A8CF</b></span><span class="avail"><i>MTL</i><i>DL</i></span></div>
+<div class="tile" style="--bg:#5E3A6E;--ink:#FFFFFF"><span class="cube"></span><span class="tname">BLACKCURRANT BUBBLEGUM</span><span class="tmeta">برقوقي غامق · <b>#5E3A6E</b></span><span class="avail"><i>MTL</i><i>SALT</i><i>DL</i></span></div>
+</div></div>
+<p class="note"><b>ملحوظة:</b> الـ Ice والـ Super Cool مش بيغيروا اللون. Mango Ice وMango Super Cool الاتنين أصفر زبدة، والفرق بيبان في كمية التلج في البوست. وكمان MTL وSALT وDL نفس اللون، والفرق في الإزازة والكلام.</p>
+<div class="multi">
+  <h3>بوست فيه كذا إزازة أو كذا لون</h3>
+  <p>عادي نحط كذا إزازة مع بعض، وعادي ندخّل كذا لون في نفس البوست. القواعد:</p>
+  <div class="mgrid">
+    <div><span class="sw2" style="background:linear-gradient(90deg,#E46A6A 0 50%,#8A5DB0 50%)"></span><b>إزازتين أو تلاتة</b><p>الخلفية تتقسم بألوان الفليڤرز، أو جريدينت ناعم بينهم. كل إزازة قدام لونها.</p></div>
+    <div><span class="sw2" style="background:linear-gradient(135deg,#BFE6FB,#6EC1F0)"></span><b>تشكيلة كبيرة (4 وأكتر)</b><p>الخلفية أزرق التلج أو أبيض ثلجي، والإزازات هي اللي بتلوّن البوست. زي بوست "أوتنج المطورين".</p></div>
+    <div><span class="sw2" style="background:linear-gradient(90deg,#F7B2A0,#F4C24F,#5FB38A)"></span><b>فليڤر مكس</b><p>زي Peach Mango Watermelon: لونه الأساسي من الجدول، وممكن نزوّد ألوان مكوناته في الفاكهة اللي حوالين الإزازة.</p></div>
+    <div><span class="sw2" style="background:#1F5FD6"></span><b>الحد الأقصى</b><p>3 ألوان فليڤرز في البوست الواحد، غير الأزرق والأبيض. أكتر من كده البوست يبان زحمة.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="type">
+  <div class="sec-top"><span class="n">04</span><h2>الخطوط</h2></div>
+  <p class="intro">خمس خطوط بس، وكلهم مجانيين من Google Fonts. ممنوع أي خط تاني.</p>
+  <div class="type">
+    <div class="spec"><span class="tag">الكلمة السكريبت</span><div class="s0">Rozetta Ice</div><p class="how">Pacifico · بنفس روح لوجو روزيتا · كلمة واحدة أو اتنين بس في البوست، زي اسم الخط أو كلمة Rozetta.</p></div>
+    <div class="spec"><span class="tag">العناوين الإنجليزي</span><div class="s1">DRAGON FRUIT</div><p class="how">Lilita One · كابيتال دايماً · أسماء الفليڤرز والتاجلاينز. خط مدوّر وتقيل يناسب الفواكه.</p></div>
+    <div class="spec"><span class="tag">العناوين العربي</span><div class="s2">روزيتا معاك في كل مود</div><p class="how">Lalezar · عناوين الميمز والبوستات التفاعلية والمناسبات.</p></div>
+    <div class="spec"><span class="tag">التفاصيل الإنجليزي</span><div class="s3">FRUITS EDITION · SUPER COOL</div><p class="how">Poppins Bold · مسافة واسعة بين الحروف · اسم الخط والكلام الصغير.</p></div>
+    <div class="spec"><span class="tag">الكلام العربي</span><div class="s4">متاح دلوقتي في كل محلات الفيب</div><p class="how">IBM Plex Sans Arabic · أي كلام طويل أو أماكن البيع.</p></div>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="sec-top"><span class="n">05</span><h2>اللوجو</h2></div>
+  <p class="intro">كلمة Rozetta بالخط اليدوي الأزرق جوه القلب الأبيض بإطار فضي، وتحتها Premium E. Juice.</p>
+  <div class="card" style="margin-bottom:14px;border:2px solid var(--blue)"><h3>إمتى نحط اللوجو؟</h3><p>لو الإزازة في البوست ولوجو روزيتا اللي على الليبل واضح، <b>منحطش لوجو</b> عشان الديزاين يفضل نضيف. اللوجو يتحط بس في البوستات اللي مفيهاش إزازة، أو لما لوجو الإزازة مش باين.</p><p style="margin-top:8px;color:var(--muted);font-size:14px">الاختبار: بصّي على البوست من الموبايل بحجمه العادي في الفيد. لو كلمة Rozetta اللي على الإزازة مش مقروءة، حطي اللوجو.</p></div>
+  <div class="logo-grid">
+    <div class="lg" style="background:#BFE6FB"><div class="heart">Rozetta</div><p><span class="ok">صح:</span> القلب الأبيض بإطاره الفضي على أي خلفية، فاتحة أو غامقة.</p></div>
+    <div class="lg" style="background:#D9578E;color:#fff"><div class="heart">Rozetta</div><p><span style="font-weight:700">صح:</span> على الخلفيات الملونة يفضل جوه القلب الأبيض عشان يتقري.</p></div>
+    <div class="lg" style="background:#fff"><p><b>المكان:</b> لما يتحط، يبقى في أي ركن من الأربعة حسب اللي يريح البوست، بمسافة 4% من الحافة.</p><p><b>الحجم:</b> عرضه حوالي 15% من عرض البوست.</p></div>
+    <div class="lg" style="background:#fff"><p><span class="no">غلط:</span> كلمة Rozetta من غير القلب، أو بلون غير الأزرق، أو لوجو مشدود أو عليه ظل تقيل.</p></div>
+  </div>
+</section>
+
+<section id="post">
+  <div class="sec-top"><span class="n">06</span><h2>شكل البوست: 5 أشكال بنبدّل بينهم</h2></div>
+  <p class="intro">مفيش قالب واحد بيتكرر. فيه 4 حاجات ثابتة في كل بوست عشان الصفحة تتعرف إنها روزيتا، والشكل نفسه بيتغير بين 5 أشكال عشان الجريد يفضل متجدد. شاه حرة جوه كل شكل، والأمثلة اللي تحت توضيحية بس.</p>
+  <p style="font-weight:600;margin-bottom:6px">الثابت في كل بوست</p>
+  <div class="fixed" style="margin-bottom:28px"><span>اللوجو باين: على الإزازة أو في الركن</span><span>لون الفليڤر من الجدول</span><span>تلج في البوست</span><span>الإزازة واضحة والليبل باين</span></div>
+  <div class="mocks">
+    <div class="mock"><div class="post" style="--bg:radial-gradient(circle at 50% 55%,#F08AB0,#D9578E 60%);--ink:#fff;--word:#fff;--label:#F7A9C8"><div class="headline">DRAGON<br>FRUIT</div><span class="fruit" style="--d:#F7F2F4;width:30%;aspect-ratio:1;left:-6%;bottom:18%"></span><span class="fruit" style="--d:#F7F2F4;width:24%;aspect-ratio:1;right:-4%;bottom:30%"></span><div class="bottle c"><span class="cap"></span><span class="body"></span></div><span class="ice" style="--s:11cqw;--r:14deg;left:24%;top:46%"></span><span class="ice" style="--s:9cqw;--r:-10deg;right:20%;top:58%"></span><span class="ice" style="--s:7cqw;--r:30deg;left:36%;bottom:8%"></span></div><p class="cap-label">1 · فاكهة وتلج<small>الإزازة في النص والفاكهة والتلج طايرين حواليها. أقوى شكل للفليڤرز.</small></p></div>
+    <div class="mock"><div class="post" style="--bg:linear-gradient(180deg,#BFE6FB,#6EC1F0);--ink:#0F1E3D;--word:#0F1E3D;--label:#F4C24F"><span class="lgo">Rozetta</span><div class="headline" style="font-size:11cqw">SUMMER<br>= ICE +<br><span class="scr" style="color:#1F5FD6">Rozetta</span></div><span class="wave"></span><div class="bottle" style="right:14cqw;width:16cqw;height:46cqw;transform:rotate(8deg)"><span class="cap"></span><span class="body"></span></div><span class="ice" style="--s:10cqw;--r:12deg;left:14%;bottom:14%"></span><span class="ice" style="--s:8cqw;--r:-18deg;left:32%;bottom:8%"></span></div><p class="cap-label">2 · لايف ستايل الصيف<small>بحر وتلج وإيد ماسكة الإزازة. زي بوست "بحر تلج روزيتا".</small></p></div>
+    <div class="mock"><div class="post" style="--bg:#F4C24F;--ink:#0F1E3D;--word:#fff;--label:#9CC56B"><div class="behind">KIWI<br>MANGO</div><div class="bottle c"><span class="cap"></span><span class="body"></span></div><span class="ice" style="--s:9cqw;--r:20deg;left:18%;bottom:10%"></span><span class="ice" style="--s:7cqw;--r:-14deg;right:20%;bottom:16%"></span></div><p class="cap-label">3 · بوستر تايبوجرافي<small>اسم الفليڤر ضخم ورا الإزازة. للفليڤرز الجديدة.</small></p></div>
+    <div class="mock"><div class="post" style="--bg:radial-gradient(circle at 50% 70%,#8A4A35,#5A2E22 55%,#2A1410);--ink:#F4F9FF;--word:#F4F9FF;--label:#C8473A"><div class="headline" style="font-size:12cqw">ROZETTA<br>BLISS</div><span class="fruit" style="--d:rgba(255,255,255,.25);width:5%;aspect-ratio:1;left:20%;top:52%"></span><span class="fruit" style="--d:rgba(255,255,255,.25);width:3%;aspect-ratio:1;left:28%;top:62%"></span><span class="fruit" style="--d:rgba(255,255,255,.25);width:4%;aspect-ratio:1;right:22%;top:48%"></span><div class="bottle c"><span class="cap"></span><span class="body"></span></div><span class="ice" style="--s:10cqw;--r:16deg;left:18%;bottom:12%"></span><span class="ice" style="--s:8cqw;--r:-12deg;right:18%;bottom:20%"></span></div><p class="cap-label">4 · Soda Edition<small>خلفية غامقة بلون المشروب وفقاقيع ورشة. للكولا والطاقة.</small></p></div>
+    <div class="mock"><div class="post" style="--bg:#fff;--ink:#0F1E3D;--word:#0F1E3D;--label:#E46A6A"><div class="split"><div style="background:#E46A6A"></div><div style="background:#8A5DB0"></div></div><span class="lgo">Rozetta</span><div class="headline" style="text-align:center;font-size:11cqw;color:#fff">THIS<br>OR THAT?</div><div class="bottle" style="left:15cqw;width:15cqw;height:44cqw"><span class="cap"></span><span class="body"></span></div><div class="bottle" style="right:15cqw;width:15cqw;height:44cqw;--label:#8A5DB0"><span class="cap"></span><span class="body"></span></div><span class="or">OR</span></div><p class="cap-label">5 · تفاعل وميمز<small>This or That وميمز بالعامية. بيجيب كومنتات وشير.</small></p></div>
+  </div>
+  <p class="note"><b>قاعدة الجريد:</b> التمبليت الواحد ممكن ينزل كسيريز، كل بوست بلون فليڤر مختلف، بس <b>نفس الديزاين ميتكررش أكتر من 3 مرات</b>، حتى لو اللون والإزازة اختلفوا. بعد التالتة نغيّر التمبليت. ومتنزلش بوستين ورا بعض بنفس اللون.</p>
+</section>
+
+<section id="formats">
+  <div class="sec-top"><span class="n">07</span><h2>المقاسات وتوزيع المحتوى</h2></div>
+  <p class="intro">جمهور روزيتا بيتفاعل مع البوستات أكتر بكتير من الريلز: أحسن بوستات الشهر جابت من 30K لـ 149K فيو، وأحسن ريل مجابش أكتر من 12K. عشان كده البوستات هي الأساس، والريلز بتكسر التكرار.</p>
+  <div class="tbl" style="margin-bottom:18px">
+    <table>
+      <thead><tr><th>النوع</th><th>المقاس</th><th>القاعدة</th></tr></thead>
+      <tbody>
+        <tr><td>بوست فيد</td><td class="en">1080 × 1350</td><td>شكل من الـ 5 أشكال، واسم الفليڤر واضح من الموبايل، وتلج في البوست.</td></tr>
+        <tr><td>ريل</td><td class="en">1080 × 1920</td><td>أول ثانيتين فيهم الإزازة مع تلج أو رشة، واسم الفليڤر في النص بعيد عن الحواف.</td></tr>
+        <tr><td>ستوري</td><td class="en">1080 × 1920</td><td>خلفية بلون الفليڤر، وسيب 250px فوق وتحت فاضيين.</td></tr>
+        <tr><td>كوفر ريل</td><td>—</td><td>مفيش كوفر مخصوص، بنختار لقطة من الريل نفسه.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-weight:600;margin-bottom:8px">توزيع البوستات في الشهر</p>
+  <div class="mix" role="img" aria-label="40 في المية برودكت، 20 لايف ستايل، 15 تفاعل وميمز، 15 أماكن البيع، 10 مناسبات">
+    <div style="flex:40;background:#1F5FD6;color:#fff">برودكت<br>40%</div>
+    <div style="flex:20;background:#D9578E;color:#fff">لايف ستايل<br>20%</div>
+    <div style="flex:15;background:#F4C24F;color:#0F1E3D">تفاعل وميمز<br>15%</div>
+    <div style="flex:15;background:#7FC8B8;color:#0F1E3D">أماكن البيع<br>15%</div>
+    <div style="flex:10;background:#F3B6C6;color:#0F1E3D">مناسبات<br>10%</div>
+  </div>
+  <p style="color:var(--muted);font-size:14px">في الجريد: متنزلش فليڤرين من نفس اللون ورا بعض. بدّل بين الألوان الدافية (مانجو وخوخ) والباردة (توت وعنب) والـ Soda Edition عشان الصفحة تبان ملونة ومتوازنة.</p>
+</section>
+
+<section id="voice">
+  <div class="sec-top"><span class="n">08</span><h2>الكلام والتاجلاينز</h2></div>
+  <p class="intro">روزيتا منعش وواثق في نفسه، وبيتكلم بالتحدي أحياناً ("مش محتاجين آراء… جودتنا باينة"). بيكلم الفيبر كصاحبه، وبيهزر من غير ما يسفّ.</p>
+  <div class="tl" style="margin-bottom:18px">
+    <span>ENJOY WITH EACH PUFF</span>
+    <span class="alt">STAY ICE. STAY ROZETTA.</span>
+    <span class="alt">FRUITS. ICE. ROZETTA.</span>
+    <span class="ar">مش محتاجين آراء… جودتنا باينة</span>
+    <span class="ar">الفليڤر الصح.. في الوقت الصح</span>
+  </div>
+  <div class="voice">
+    <div class="say"><h3 style="color:var(--blue)">الإنجليزي</h3><ul><li>للتاجلاينز وأسماء الفليڤرز بس.</li><li>جمل قصيرة، 2 لـ 4 كلمات، بنقطة في الآخر.</li><li>مثال: <span class="en">Sweet. Cool. Tropical.</span></li></ul></div>
+    <div class="say"><h3 style="color:#D9578E">العامية المصرية</h3><ul><li>للكابشنز والميمز والتفاعل.</li><li>سؤال بسيط في آخر الكابشن: "إنت فريق المانجو ولا فريق التوت؟"</li><li>هزار على مواقف الفيبرز والحر، مش على حد.</li></ul></div>
+    <div class="say"><h3 style="color:#0F1E3D">ثوابت الكابشن</h3><ul><li>سطر عن الفليڤر، وسطر "متاح في"، وسؤال.</li><li>هاشتاج ثابت: <span class="en">#rozetta_juice</span></li><li>للبالغين بس، ومن غير أي كلام عن الصحة.</li><li>بسبب سياسات فيسبوك: ممنوع كلمة "توباكو" أو "تبغ" أو "سجاير" أو "نيكوتين" في الكابشن.</li><li>ممنوع كلمة "طعم" أو "نكهة" في الكابشن والديزاين. بنكتب <b style="color:var(--blue)">فليڤر</b> بس.</li></ul></div>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="sec-top"><span class="n">09</span><h2>اعمل ومتعملش</h2></div>
+  <div class="dd">
+    <div class="say" style="--k:#1FA35B"><h3>اعمل</h3><ul><li>لون الفليڤر من الجدول بالظبط.</li><li>تلج في كل بوست وكل ريل.</li><li>اسم الفليڤر كبير ومقروء من الموبايل.</li><li>الإزازة واضحة والليبل باين.</li><li>نفس الديزاين ميتكررش أكتر من 3 مرات، حتى بلون وإزازة مختلفين، وبدّل بين الـ 5 أشكال.</li></ul></div>
+    <div class="say" style="--k:#E5383B"><h3>متعملش</h3><ul><li>لون مش في الجدول أو ألوان فاقعة نيون، أو أكتر من 3 ألوان فليڤرز في بوست واحد.</li><li>أكتر من خطين في البوست الواحد (غير السكريبت).</li><li>شخصيات كرتون معروفة أو لوجوهات براندات تانية (غير محلات البيع).</li><li>أي حد شكله صغير في السن، أو كلام إن الفيب صحي أو بيبطّل سجاير.</li></ul></div>
+  </div>
+</section>
+
+<section id="checklist">
+  <div class="sec-top"><span class="n">10</span><h2>قبل ما أي بوست ينزل</h2></div>
+  <ul class="check">
+    <li>اللوجو باين: على الإزازة بوضوح، أو في ركن من الأربعة لو مفيش إزازة.</li>
+    <li>لون الخلفية هو لون الفليڤر من الجدول.</li>
+    <li>فيه تلج في البوست.</li>
+    <li>الخطوط من الخمسة بس.</li>
+    <li>الكابشن فيه سؤال والهاشتاج الثابت.</li>
+    <li>البوست مش نفس لون اللي قبله.</li>
+    <li>نفس الديزاين ده (بأي لون أو إزازة) منزلش 3 مرات قبل كده.</li>
+  </ul>
+</section>
+
+<footer><span>Hard Rock Agency · هوية Rozetta Juice</span><span>نوفمبر 2026</span></footer>
+</div>
+</body>
+</html>
